@@ -1,0 +1,36 @@
+# Large binary files
+*.psarc
+*.exe
+*.dll
+
+# Generated MIDI files (optional - pode commitar MIDIs finais)
+Boss DR-880 MIDI files/*.mid
+
+# Python dependencies and cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+/tmp/
+/temp/
+
+# Python virtual environments
+.env
+.venv
