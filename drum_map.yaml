@@ -1,0 +1,6 @@
+# Mapa de notas de bateria: nota de origem (GM) -> nota na DR-880.
+# Os kits da DR-880 seguem o padrão GM da Roland, então o mapa começa vazio (identidade).
+# Se algum instrumento soar errado no aparelho, adicione aqui. Exemplos:
+#   59: 51   # Ride Cymbal 2 -> Ride Cymbal 1
+#   55: 49   # Splash -> Crash 1
+map: {}

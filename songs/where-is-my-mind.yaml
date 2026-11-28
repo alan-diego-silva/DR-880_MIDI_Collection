@@ -1,0 +1,19 @@
+title: Where Is My Mind
+artist: Pixies
+# Coloque o arquivo baixado em sources/ (a pasta não vai para o GitHub).
+source: sources/where-is-my-mind-freemidi.mid
+
+# Opcionais (rode "py dr880.py inspect <arquivo>" para ver as faixas):
+# tempo: 80              # força um tempo único (a DR-880 só aceita um)
+# drum_track: Drums      # índice ou parte do nome da faixa
+# bass_track: Bass
+# quantize: 16           # alinha notas à grade de semicolcheias (útil em MIDIs da internet)
+# bass_transpose: 0      # semitons
+# bass_range: [28, 67]   # notas fora dessa faixa sobem/descem oitavas
+first_pattern: 401       # primeiro pattern de usuário a ser usado na DR-880
+
+# Se o arquivo não tiver marcadores de seção, defina aqui (compassos tocados, 1 = primeiro):
+# sections:
+#   - {name: Intro,  from: 1,  to: 4}
+#   - {name: Verso,  from: 5,  to: 12}
+#   - {name: Refrao, from: 13, to: 20}

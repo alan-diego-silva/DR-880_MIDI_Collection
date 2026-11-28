@@ -1,10 +1,7 @@
-# Large binary files
-*.psarc
-*.exe
-*.dll
-
-# Generated MIDI files (optional - pode commitar MIDIs finais)
-Boss DR-880 MIDI files/*.mid
+# Song sources and generated MIDI (copyrighted transcriptions, personal use only)
+sources/*
+!sources/.gitkeep
+output/
 
 # Python dependencies and cache
 __pycache__/
